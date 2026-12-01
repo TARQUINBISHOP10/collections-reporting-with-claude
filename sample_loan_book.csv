@@ -1,0 +1,226 @@
+loan_id,borrower,segment,region,status,outstanding_balance_zar,monthly_instalment_zar,arrears_zar,last_payment_date,security_value_zar,payment_plan_broken
+LN-0001,Johan Ndlovu,Commercial,Eastern Cape,Active,224172.23,4800.0,0.0,2026-11-09,238000.0,N
+LN-0002,Ayesha Botha,Residential,Eastern Cape,ACTIVE ,249974.23,7900.0,0.0,2026-11-10,275000.0,N
+LN-0003,Johan Khumalo,Arrear levy loan,Gauteng,Pmt Plan,87666.1,3400.0,9406.67,2026-08-15,141000.0,N
+LN-0004,Zanele Ndlovu,Commercial,Western Cape,Payment plan,3644916.35,61800.0,98880.0,2026-10-04,3609000.0,Y
+LN-0005,Zanele Naidoo,Residential,KwaZulu-Natal,ACTIVE ,263779.53,11600.0,0.0,2026-11-22,372000.0,N
+LN-0006,Lerato Pretorius,Residential,Eastern Cape,With attorneys,469540.52,9500.0,133633.33,2025-09-17,505000.0,N
+LN-0007,Anna Smith,Arrear levy loan,Eastern Cape,ACTIVE ,1070710.32,24000.0,17600.0,2026-11-07,2020000.0,N
+LN-0008,Themba Naidoo,Residential,KwaZulu-Natal,active,1340193.31,32700.0,25070.0,2026-10-26,1264000.0,N
+LN-0009,Pieter Nel,Residential,Eastern Cape,Active,1052840.2,25600.0,0.0,2026-11-18,1645000.0,N
+LN-0010,Michael Ndlovu,Arrear levy loan,Eastern Cape,ACTIVE ,1298175.19,27300.0,0.0,2026-11-11,3245000.0,N
+LN-0011,Ruan van der Merwe,Arrear levy loan,KwaZulu-Natal,Actv,1298699.7,40500.0,0.0,2026-11-13,1367000.0,N
+LN-0012,Bongani Jacobs,Residential,Western Cape,payment plan,108563.59,2900.0,5220.0,2026-10-04,103000.0,N
+LN-0013,Bongani Botha,Residential,Gauteng,payment plan,1192357.34,41300.0,125276.67,2026-08-20,1136000.0,N
+LN-0014,Elsa Nel,Arrear levy loan,Western Cape,ACTIVE ,256784.66,4700.0,0.0,2026-11-06,571000.0,N
+LN-0015,Zanele Pretorius,Commercial,Eastern Cape,Legal,2322978.58,73400.0,897926.67,2025-11-06,3872000.0,N
+LN-0016,Anna Botha,Residential,Gauteng,Active,195048.47,6000.0,0.0,2026-11-30,476000.0,N
+LN-0017,Elsa Botha,Arrear levy loan,Eastern Cape,Actv,133490.86,6700.0,0.0,2026-11-26,144000.0,N
+LN-0018,Thandi Dlamini,Residential,Eastern Cape,ACTIVE ,209844.35,6600.0,0.0,2026-11-07,538000.0,N
+LN-0019,Nomsa van der Merwe,Arrear levy loan,Eastern Cape,Active,147882.11,7600.0,0.0,2026-11-25,259000.0,N
+LN-0020,Michael Dlamini,Residential,Western Cape,PP,1698412.54,52000.0,109200.0,2026-09-13,2295000.0,Y
+LN-0021,Elsa Naidoo,Residential,Western Cape,ACTIVE ,1712785.42,35800.0,47733.33,2026-10-04,1946000.0,N
+LN-0022,Lerato Dlamini,Residential,Gauteng,active,95943.86,6500.0,6933.33,2026-10-13,88000.0,N
+LN-0023,Johan Khumalo,Residential,KwaZulu-Natal,Pmt Plan,254978.69,4400.0,10706.67,2026-08-30,671000.0,Y
+LN-0024,Johan Dlamini,Arrear levy loan,Eastern Cape,Active,304638.89,13600.0,0.0,2026-11-20,279000.0,N
+LN-0025,Lerato Pretorius,Residential,KwaZulu-Natal,Active,485235.67,14600.0,0.0,2026-11-23,747000.0,N
+LN-0026,Pieter Mokoena,Commercial,KwaZulu-Natal,legal,1137981.69,74500.0,357600.0,2026-07-06,1074000.0,N
+LN-0027,Ayesha Mokoena,Arrear levy loan,Gauteng,Active,255531.45,11000.0,3300.0,2026-11-20,608000.0,N
+LN-0028,Thandi van der Merwe,Residential,Western Cape,Legal,269440.52,9600.0,55360.0,2026-05-28,337000.0,N
+LN-0029,Anna Smith,Arrear levy loan,Western Cape,active,628582.52,18800.0,0.0,2026-11-05,556000.0,N
+LN-0030,Nomsa Naidoo,Commercial,Western Cape,Actv,1324958.1,35600.0,33226.67,2026-10-29,1216000.0,N
+LN-0031,Karin Naidoo,Residential,Gauteng,Actv,1244285.68,39500.0,0.0,2026-11-07,1244000.0,N
+LN-0032,Nomsa Botha,Arrear levy loan,Gauteng,active,1053356.62,42700.0,0.0,2026-11-21,1043000.0,N
+LN-0033,Ruan Dlamini,Residential,Gauteng,ACTIVE ,363439.4,16200.0,0.0,2026-11-14,542000.0,N
+LN-0034,Ayesha Ndlovu,Residential,Gauteng,Actv,1136990.27,28900.0,0.0,2026-11-07,1160000.0,N
+LN-0035,David Smith,Arrear levy loan,Eastern Cape,Active,331270.13,10000.0,0.0,2026-11-05,425000.0,N
+LN-0036,Ayesha Smith,Arrear levy loan,Eastern Cape,ACTIVE ,1425038.91,46300.0,33953.33,2026-10-30,1875000.0,N
+LN-0037,Michael Nel,Commercial,Gauteng,ACTIVE ,967234.42,24800.0,10746.67,2026-10-29,1194000.0,N
+LN-0038,Elsa Pillay,Residential,Western Cape,Active,566295.93,17000.0,11900.0,2026-10-19,1089000.0,N
+LN-0039,David Naidoo,Residential,Gauteng,Active,1090366.89,34000.0,3400.0,2026-11-06,1817000.0,N
+LN-0040,Elsa Khumalo,Residential,Western Cape,active,906256.31,20400.0,42840.0,2026-09-06,996000.0,N
+LN-0041,Themba Dlamini,Commercial,Western Cape,Payment plan,155711.61,4900.0,8983.33,,139000.0,N
+LN-0042,Ayesha Nel,Arrear levy loan,Eastern Cape,legal,1100101.11,24700.0,325216.67,2025-10-17,1310000.0,N
+LN-0043,Elsa Jacobs,Arrear levy loan,Western Cape,ACTIVE ,743006.68,17500.0,0.0,2026-11-06,766000.0,N
+LN-0044,Nomsa Khumalo,Residential,Western Cape,active,1293982.62,26600.0,0.0,2026-11-28,2813000.0,N
+LN-0045,Sipho Ndlovu,Residential,Eastern Cape,Actv,407207.29,17500.0,0.0,,617000.0,N
+LN-0046,Nomsa Pretorius,Residential,Western Cape,ACTIVE ,682557.35,20700.0,40020.0,2026-09-10,864000.0,N
+LN-0047,Pieter Ndlovu,Residential,Gauteng,Actv,125338.29,5000.0,0.0,2026-11-25,123000.0,N
+LN-0048,Michael Smith,Commercial,Western Cape,Actv,"R 2,902,918.91",65000.0,0.0,2026-11-25,7443000.0,N
+LN-0049,Elsa Dlamini,Residential,Gauteng,ACTIVE ,1310879.88,36900.0,0.0,2026-11-22,1285000.0,N
+LN-0050,Nomsa Naidoo,Residential,Eastern Cape,Payment plan,266873.52,6900.0,25530.0,2026-08-11,314000.0,N
+LN-0051,Bongani van der Merwe,Residential,Gauteng,ACTIVE ,1336097.07,31400.0,37680.0,2026-10-01,1323000.0,N
+LN-0052,Nomsa van der Merwe,Commercial,KwaZulu-Natal,Active,2004206.46,119400.0,0.0,2026-11-12,2227000.0,N
+LN-0053,Ruan Dlamini,Arrear levy loan,Eastern Cape,Actv,881362.39,24900.0,0.0,2026-11-28,1175000.0,N
+LN-0054,Karin Ndlovu,Residential,Eastern Cape,Actv,793057.75,38000.0,34200.0,2026-10-29,844000.0,N
+LN-0055,Themba Botha,Residential,Eastern Cape,Actv,1263129.88,37700.0,0.0,2026-11-28,2216000.0,N
+LN-0056,Karin Nel,Residential,Gauteng,active,578032.64,21600.0,0.0,2026-11-22,932000.0,N
+LN-0057,Themba Dlamini,Residential,Gauteng,ACTIVE ,1115124.71,35300.0,0.0,2026-11-10,1212000.0,N
+LN-0058,Ruan Smith,Residential,Eastern Cape,ACTIVE ,879535.5,30600.0,0.0,2026-11-14,1396000.0,N
+LN-0059,Elsa Mokoena,Residential,KwaZulu-Natal,Active,384305.53,8900.0,12163.33,2026-10-15,769000.0,N
+LN-0060,Anna Nel,Arrear levy loan,KwaZulu-Natal,active,"R 540,346.67",12500.0,0.0,2026-11-26,948000.0,N
+LN-0061,Lerato Dlamini,Commercial,KwaZulu-Natal,Actv,1880453.54,52000.0,0.0,2026-11-15,2686000.0,N
+LN-0062,Bongani van der Merwe,Residential,Western Cape,Active,214273.05,6100.0,0.0,2026-11-26,456000.0,N
+LN-0063,Bongani Ndlovu,Commercial,Eastern Cape,ACTIVE ,1402969.52,36000.0,24000.0,,1299000.0,N
+LN-0064,Johan Naidoo,Commercial,Western Cape,legal,204126.03,12000.0,56400.0,2026-07-06,365000.0,N
+LN-0065,Bongani Pillay,Commercial,Eastern Cape,Active,564198.09,21100.0,0.0,2026-11-29,1045000.0,N
+LN-0066,Pieter Mokoena,Commercial,Western Cape,Payment plan,3805187.95,99400.0,168980.0,2026-10-07,4817000.0,Y
+LN-0067,Karin Nel,Arrear levy loan,Eastern Cape,Actv,494737.84,21900.0,65700.0,2026-08-10,738000.0,N
+LN-0068,Sipho Jacobs,Residential,KwaZulu-Natal,Active,113455.63,4300.0,0.0,2026-11-28,214000.0,N
+LN-0069,Elsa van der Merwe,Arrear levy loan,Eastern Cape,ACTIVE ,239127.51,9500.0,0.0,2026-11-12,342000.0,N
+LN-0070,Michael Nel,Residential,Gauteng,Actv,433943.06,11800.0,0.0,2026-11-15,748000.0,N
+LN-0071,Themba Khumalo,Residential,Gauteng,active,540777.57,15000.0,0.0,2026-11-30,615000.0,N
+LN-0072,Bongani Pretorius,Commercial,Eastern Cape,Active,1103554.52,61800.0,0.0,2026-11-22,1397000.0,N
+LN-0073,Thandi Pretorius,Residential,Gauteng,active,875348.89,20700.0,36570.0,2026-10-06,1652000.0,N
+LN-0074,Pieter Khumalo,Residential,Western Cape,active,1244496.61,25400.0,0.0,2026-11-15,2305000.0,N
+LN-0075,Bongani Ndlovu,Arrear levy loan,Eastern Cape,payment plan,546249.72,12200.0,17893.33,2026-10-17,942000.0,N
+LN-0076,Michael Botha,Residential,Eastern Cape,Payment plan,402095.66,15300.0,21930.0,2026-09-26,745000.0,Y
+LN-0077,Elsa Dlamini,Residential,Western Cape,ACTIVE ,1499047.41,49400.0,0.0,2026-11-10,1327000.0,N
+LN-0078,Pieter van der Merwe,Arrear levy loan,Eastern Cape,ACTIVE ,1066400.65,36400.0,0.0,2026-11-07,2269000.0,N
+LN-0079,Ruan Jacobs,Residential,Eastern Cape,Active,1062910.97,25800.0,24080.0,2026-10-16,1635000.0,N
+LN-0080,Thandi Pretorius,Commercial,Western Cape,ACTIVE ,1021974.39,35100.0,11700.0,2026-11-07,904000.0,N
+LN-0081,Lerato Naidoo,Arrear levy loan,Western Cape,Payment plan,147234.65,4600.0,6133.33,2026-10-08,184000.0,N
+LN-0082,Karin Jacobs,Residential,Gauteng,Actv,654503.25,30300.0,0.0,2026-11-10,1190000.0,N
+LN-0083,Ayesha Pillay,Arrear levy loan,KwaZulu-Natal,Actv,750524.05,27400.0,0.0,2026-11-12,1272000.0,N
+LN-0084,Bongani Pillay,Arrear levy loan,KwaZulu-Natal,Active,247185.07,10700.0,0.0,2026-11-12,386000.0,N
+LN-0085,Elsa Mokoena,Arrear levy loan,Western Cape,ACTIVE ,"R 1,025,953.72",29000.0,0.0,2026-11-07,908000.0,N
+LN-0086,Thandi Jacobs,Residential,Gauteng,ACTIVE ,411674.51,12200.0,0.0,2026-11-09,404000.0,N
+LN-0087,Lerato Botha,Arrear levy loan,Western Cape,ACTIVE ,202281.59,3500.0,0.0,2026-11-20,213000.0,N
+LN-0088,Ruan van der Merwe,Commercial,Eastern Cape,Active,4169081.39,118400.0,272320.0,2026-09-13,4389000.0,N
+LN-0089,Michael Dlamini,Residential,KwaZulu-Natal,Active,1096188.14,43800.0,122640.0,2026-08-21,1713000.0,N
+LN-0090,Nomsa Pretorius,Residential,Gauteng,ACTIVE ,1004200.45,26100.0,16530.0,2026-10-31,2282000.0,N
+LN-0091,Thandi Naidoo,Arrear levy loan,Gauteng,Active,508084.24,14100.0,0.0,2026-11-21,584000.0,N
+LN-0092,Ayesha Ndlovu,Residential,Western Cape,Actv,428501.14,27300.0,0.0,2026-11-16,659000.0,N
+LN-0093,Nomsa Smith,Commercial,Gauteng,ACTIVE ,2301594.16,58500.0,17550.0,2026-11-07,3242000.0,N
+LN-0094,Themba van der Merwe,Commercial,Western Cape,Active,2126541.84,92400.0,0.0,2026-11-27,1916000.0,N
+LN-0095,David Botha,Residential,KwaZulu-Natal,legal,278618.97,16400.0,269506.67,2025-07-01,353000.0,N
+LN-0096,Lerato van der Merwe,Arrear levy loan,Gauteng,active,1179757.91,33700.0,0.0,2026-11-13,2145000.0,N
+LN-0097,Ayesha Nel,Residential,Gauteng,Active,685775.81,28900.0,0.0,2026-11-29,1524000.0,N
+LN-0098,Bongani Pretorius,Residential,Gauteng,Active,1007653.28,23900.0,0.0,2026-11-11,2652000.0,N
+LN-0099,Johan Smith,Arrear levy loan,Western Cape,Active,1313758.06,25700.0,0.0,2026-11-16,3204000.0,N
+LN-0100,Ayesha van der Merwe,Residential,Gauteng,active,1234562.53,23500.0,18016.67,2026-10-22,2092000.0,N
+LN-0101,Ayesha Smith,Residential,KwaZulu-Natal,ACTIVE ,1016014.47,44300.0,0.0,2026-11-07,2363000.0,N
+LN-0102,Zanele Naidoo,Arrear levy loan,Gauteng,ACTIVE ,525715.73,21000.0,0.0,2026-11-17,1223000.0,N
+LN-0103,Bongani Smith,Commercial,Gauteng,legal,1919742.43,41300.0,653916.67,2025-08-11,1714000.0,N
+LN-0104,Ayesha Nel,Residential,Gauteng,ACTIVE ,"R 574,498.93",26200.0,62880.0,2026-09-01,1084000.0,N
+LN-0105,Johan Naidoo,Residential,Gauteng,Active,212918.71,12100.0,24200.0,2026-09-13,242000.0,N
+LN-0106,Johan Dlamini,Arrear levy loan,Western Cape,active,307563.77,10200.0,0.0,2026-11-07,504000.0,N
+LN-0107,Karin Botha,Arrear levy loan,Gauteng,ACTIVE ,150060.0,5000.0,0.0,2026-11-11,214000.0,N
+LN-0108,Anna Dlamini,Residential,Western Cape,ACTIVE ,349156.34,14100.0,7520.0,2026-11-07,521000.0,N
+LN-0109,Nomsa Nel,Arrear levy loan,KwaZulu-Natal,Active,503261.88,28200.0,37600.0,2026-10-16,1118000.0,N
+LN-0110,Michael Pillay,Residential,Eastern Cape,ACTIVE ,"R 555,788.26",30100.0,0.0,2026-11-20,686000.0,N
+LN-0111,Johan Khumalo,Residential,Gauteng,active,144014.53,5000.0,0.0,2026-11-08,132000.0,N
+LN-0112,Lerato van der Merwe,Residential,Gauteng,active,707243.4,22800.0,0.0,2026-11-23,1141000.0,N
+LN-0113,Pieter Jacobs,Arrear levy loan,Gauteng,payment plan,329155.97,17900.0,34010.0,2026-09-26,645000.0,N
+LN-0114,Ruan Jacobs,Commercial,KwaZulu-Natal,active,2161296.5,47100.0,29830.0,2026-10-24,2513000.0,N
+LN-0115,Themba Pretorius,Residential,Gauteng,Active,359732.13,17700.0,15340.0,2026-10-19,877000.0,N
+LN-0116,Anna Pretorius,Residential,Western Cape,ACTIVE ,477894.06,10200.0,9520.0,2026-10-21,664000.0,N
+LN-0117,Johan Nel,Commercial,Western Cape,Legal,2282955.25,38600.0,413020.0,2026-01-03,2003000.0,N
+LN-0118,Michael Khumalo,Residential,KwaZulu-Natal,Active,402098.69,19900.0,0.0,2026-11-19,372000.0,N
+LN-0119,Pieter Smith,Arrear levy loan,Gauteng,active,"R 1,004,686.23",20000.0,0.0,2026-11-21,1827000.0,N
+LN-0120,Michael Jacobs,Arrear levy loan,KwaZulu-Natal,active,507442.11,13800.0,10120.0,2026-11-06,846000.0,N
+LN-0121,Zanele Mokoena,Commercial,Western Cape,active,1560306.54,107700.0,186680.0,2026-09-23,2438000.0,N
+LN-0122,Thandi Nel,Residential,Gauteng,ACTIVE ,648264.73,42400.0,0.0,2026-11-21,629000.0,N
+LN-0123,Lerato Pillay,Arrear levy loan,Eastern Cape,Active,1090371.6,20400.0,3400.0,2026-11-01,1283000.0,N
+LN-0124,Nomsa Nel,Residential,Western Cape,ACTIVE ,695603.13,27400.0,0.0,2026-11-07,710000.0,N
+LN-0125,Bongani Khumalo,Arrear levy loan,Eastern Cape,legal,1462759.18,29600.0,187466.67,2026-05-10,2032000.0,N
+LN-0126,Thandi Pillay,Arrear levy loan,Gauteng,ACTIVE ,1175870.88,27600.0,0.0,2026-11-19,1488000.0,N
+LN-0127,Nomsa Pretorius,Residential,KwaZulu-Natal,Active,386669.07,9400.0,0.0,2026-11-28,348000.0,N
+LN-0128,Thandi Pillay,Residential,KwaZulu-Natal,active,327327.54,16700.0,0.0,2026-11-23,885000.0,N
+LN-0129,Johan Dlamini,Residential,KwaZulu-Natal,payment plan,548980.63,17100.0,47310.0,2026-08-20,1569000.0,N
+LN-0130,Nomsa Khumalo,Commercial,Eastern Cape,Active,1827686.37,55200.0,0.0,2026-11-21,4062000.0,N
+LN-0131,Ayesha Dlamini,Residential,KwaZulu-Natal,active,1236412.08,40200.0,1340.0,2026-11-07,2688000.0,N
+LN-0132,Sipho Khumalo,Commercial,Eastern Cape,Active,383467.38,28600.0,16206.67,2026-10-28,485000.0,N
+LN-0133,Thandi Ndlovu,Commercial,KwaZulu-Natal,active,3984877.0,67300.0,0.0,,7379000.0,N
+LN-0134,Pieter van der Merwe,Residential,Eastern Cape,Active,871570.96,28900.0,63580.0,2026-09-10,1013000.0,N
+LN-0135,Elsa Mokoena,Residential,Gauteng,active,222745.85,3500.0,0.0,2026-11-14,332000.0,N
+LN-0136,Michael Pillay,Residential,Eastern Cape,Actv,851388.8,39100.0,0.0,2026-11-05,1330000.0,N
+LN-0137,Ayesha van der Merwe,Residential,Eastern Cape,active,326779.84,13200.0,5280.0,2026-10-24,778000.0,N
+LN-0138,Lerato Pillay,Commercial,Eastern Cape,ACTIVE ,873354.36,38500.0,0.0,2026-11-11,949000.0,N
+LN-0139,Johan Jacobs,Residential,Eastern Cape,With attorneys,731412.63,40400.0,545400.0,2025-09-26,659000.0,N
+LN-0140,Anna Naidoo,Commercial,Gauteng,active,3221161.78,52800.0,0.0,2026-11-09,3287000.0,N
+LN-0141,Zanele Smith,Arrear levy loan,Eastern Cape,Active,583269.05,17700.0,0.0,2026-11-09,822000.0,N
+LN-0142,Lerato Pretorius,Commercial,Eastern Cape,Active,1287158.17,60700.0,0.0,,3479000.0,N
+LN-0143,Pieter van der Merwe,Residential,Eastern Cape,active,318394.31,17300.0,0.0,2026-11-15,624000.0,N
+LN-0144,Johan Nel,Arrear levy loan,KwaZulu-Natal,ACTIVE ,"R 832,608.53",22300.0,0.0,2026-11-20,946000.0,N
+LN-0145,David Naidoo,Arrear levy loan,Western Cape,LEGAL,798430.96,23300.0,323870.0,2025-10-02,1774000.0,N
+LN-0146,Johan Mokoena,Residential,Eastern Cape,Actv,783266.64,28800.0,0.0,2026-11-11,739000.0,N
+LN-0147,Zanele Naidoo,Commercial,Western Cape,payment plan,1999430.12,59000.0,123900.0,2026-09-14,2247000.0,N
+LN-0148,Nomsa Smith,Arrear levy loan,KwaZulu-Natal,Active,112127.65,4200.0,0.0,2026-11-20,102000.0,N
+LN-0149,Lerato Ndlovu,Residential,Western Cape,active,934559.55,29200.0,4866.67,2026-11-23,1246000.0,N
+LN-0150,Karin Jacobs,Commercial,Western Cape,Actv,1244476.3,94800.0,85320.0,2026-11-03,3035000.0,N
+LN-0151,Michael Mokoena,Commercial,Eastern Cape,Legal,287542.74,5500.0,67833.33,2025-11-10,523000.0,N
+LN-0152,Ruan Pillay,Commercial,KwaZulu-Natal,Actv,492856.96,18400.0,0.0,2026-11-26,821000.0,N
+LN-0153,Thandi Dlamini,Residential,KwaZulu-Natal,Actv,331617.42,14200.0,5206.67,2026-11-05,603000.0,N
+LN-0154,Lerato Pretorius,Arrear levy loan,Eastern Cape,LEGAL,843045.9,22800.0,130720.0,2026-05-19,1405000.0,N
+LN-0155,Zanele Dlamini,Arrear levy loan,Gauteng,ACTIVE ,650629.67,20300.0,0.0,2026-11-23,1251000.0,N
+LN-0156,Karin Pillay,Residential,KwaZulu-Natal,Actv,571293.04,31000.0,16533.33,2026-11-11,828000.0,N
+LN-0157,Karin Ndlovu,Residential,Gauteng,active,447689.18,16600.0,3873.33,2026-11-11,597000.0,N
+LN-0158,Anna Dlamini,Arrear levy loan,Gauteng,payment plan,484739.57,18700.0,25556.67,2026-10-01,638000.0,N
+LN-0159,Michael Ndlovu,Arrear levy loan,KwaZulu-Natal,ACTIVE ,450981.62,28600.0,0.0,2026-11-11,752000.0,N
+LN-0160,Thandi Khumalo,Commercial,KwaZulu-Natal,Active,1615299.55,55500.0,0.0,2026-11-30,2524000.0,N
+LN-0161,Lerato Nel,Commercial,Eastern Cape,active,664610.74,30900.0,25750.0,2026-11-04,811000.0,N
+LN-0162,Ayesha Pillay,Arrear levy loan,Western Cape,Actv,"R 199,790.89",9200.0,7053.33,2026-10-28,290000.0,N
+LN-0163,David Nel,Commercial,KwaZulu-Natal,Actv,2414299.93,77900.0,0.0,2026-11-08,5248000.0,N
+LN-0164,Karin Ndlovu,Commercial,Eastern Cape,active,"R 893,287.80",43500.0,0.0,2026-11-19,1004000.0,N
+LN-0165,David Pillay,Arrear levy loan,Eastern Cape,ACTIVE ,632925.15,17800.0,0.0,2026-11-06,1091000.0,N
+LN-0166,Michael Smith,Residential,Western Cape,With attorneys,467960.26,20500.0,314333.33,2025-08-06,600000.0,N
+LN-0167,David Nel,Residential,KwaZulu-Natal,ACTIVE ,1396645.43,49800.0,0.0,2026-11-07,1913000.0,N
+LN-0168,Anna van der Merwe,Residential,Eastern Cape,ACTIVE ,1146911.34,18400.0,4906.67,2026-11-15,1334000.0,N
+LN-0169,Elsa Pretorius,Arrear levy loan,Western Cape,Pmt Plan,326913.85,9300.0,9610.0,2026-10-10,297000.0,Y
+LN-0170,Anna Naidoo,Commercial,Eastern Cape,active,2970887.03,96800.0,0.0,2026-11-07,2884000.0,N
+LN-0171,Sipho Mokoena,Arrear levy loan,Gauteng,ACTIVE ,211181.49,4700.0,13473.33,2026-08-27,201000.0,N
+LN-0172,David van der Merwe,Residential,KwaZulu-Natal,active,1794460.37,39900.0,0.0,2026-11-14,2492000.0,N
+LN-0173,Michael Khumalo,Arrear levy loan,KwaZulu-Natal,Active,1102315.59,31800.0,32860.0,2026-10-06,2205000.0,N
+LN-0174,Themba Mokoena,Residential,KwaZulu-Natal,With attorneys,160755.32,6100.0,68116.67,2025-12-22,244000.0,N
+LN-0175,Bongani Naidoo,Commercial,Eastern Cape,ACTIVE ,1361717.99,53900.0,0.0,2026-11-09,3095000.0,N
+LN-0176,Themba Pillay,Commercial,KwaZulu-Natal,LEGAL,1473925.98,70900.0,659370.0,2026-02-20,2019000.0,N
+LN-0177,Johan Nel,Arrear levy loan,Eastern Cape,Pmt Plan,832782.75,41300.0,77093.33,2026-09-11,1003000.0,Y
+LN-0178,Themba van der Merwe,Commercial,Western Cape,Actv,314623.4,9500.0,0.0,2026-11-26,655000.0,N
+LN-0179,Bongani Pillay,Residential,Gauteng,Actv,635670.82,16800.0,42000.0,2026-08-30,883000.0,N
+LN-0180,Anna van der Merwe,Residential,Eastern Cape,Active,100221.17,2500.0,0.0,2026-11-08,251000.0,N
+LN-0181,Michael Pretorius,Residential,Eastern Cape,Actv,384644.68,11000.0,0.0,2026-11-17,592000.0,N
+LN-0182,Michael Nel,Residential,Western Cape,legal,1033177.16,43200.0,228960.0,2026-06-19,906000.0,N
+LN-0183,Nomsa Botha,Arrear levy loan,Eastern Cape,With attorneys,1022094.21,35100.0,383760.0,2025-12-20,1572000.0,N
+LN-0184,Sipho Botha,Residential,Western Cape,Legal,422568.61,7700.0,123713.33,2025-07-23,503000.0,N
+LN-0185,Nomsa Nel,Residential,Western Cape,Active,106869.35,5800.0,4446.67,2026-11-06,160000.0,N
+LN-0186,Ruan Botha,Residential,KwaZulu-Natal,active,1347612.97,51400.0,0.0,2026-11-12,1624000.0,N
+LN-0187,Lerato Jacobs,Arrear levy loan,Eastern Cape,Actv,747099.71,19300.0,0.0,2026-11-12,712000.0,N
+LN-0188,Bongani Khumalo,Residential,Western Cape,Actv,411495.94,19200.0,8320.0,2026-11-04,605000.0,N
+LN-0189,Pieter Khumalo,Residential,Western Cape,ACTIVE ,516946.42,14100.0,30550.0,2026-09-13,646000.0,N
+LN-0190,Michael Jacobs,Residential,Gauteng,Legal,882257.91,25000.0,436666.67,,2262000.0,N
+LN-0191,Sipho Botha,Residential,Western Cape,Active,698184.86,25700.0,41120.0,2026-10-04,623000.0,N
+LN-0192,Bongani Khumalo,Arrear levy loan,Eastern Cape,With attorneys,687957.08,33600.0,500640.0,2025-09-02,871000.0,N
+LN-0193,Ruan Botha,Residential,KwaZulu-Natal,With attorneys,770433.73,12200.0,133793.33,2025-12-21,803000.0,N
+LN-0194,Ayesha Mokoena,Residential,Western Cape,active,574080.14,18500.0,0.0,2026-11-12,709000.0,N
+LN-0195,Elsa Pretorius,Residential,Western Cape,Pmt Plan,785100.37,18100.0,45853.33,2026-08-22,777000.0,Y
+LN-0196,Johan Jacobs,Arrear levy loan,Gauteng,Legal,975182.93,28500.0,349600.0,2025-11-11,2566000.0,N
+LN-0197,Anna Ndlovu,Residential,Eastern Cape,Actv,548854.5,39400.0,0.0,2026-11-14,773000.0,N
+LN-0198,Sipho Nel,Residential,Eastern Cape,active,879489.88,15700.0,0.0,2026-11-13,778000.0,N
+LN-0199,Michael van der Merwe,Residential,KwaZulu-Natal,Actv,222022.43,5500.0,0.0,2026-11-19,396000.0,N
+LN-0200,Anna van der Merwe,Residential,Eastern Cape,Actv,519872.34,13900.0,4633.33,2026-10-31,456000.0,N
+LN-0201,Ruan Ndlovu,Residential,Gauteng,Active,654407.32,16400.0,12573.33,2026-10-25,752000.0,N
+LN-0202,Karin Nel,Residential,Gauteng,active,626305.36,36200.0,22926.67,2026-11-09,696000.0,N
+LN-0203,Bongani Naidoo,Arrear levy loan,Western Cape,LEGAL,618479.47,11500.0,149883.33,2025-10-23,567000.0,N
+LN-0204,Zanele Dlamini,Commercial,Gauteng,Actv,2259275.0,65300.0,0.0,2026-11-08,2429000.0,N
+LN-0205,Karin Pretorius,Residential,Eastern Cape,active,"R 172,615.34",8100.0,5400.0,2026-10-17,283000.0,N
+LN-0206,Bongani Botha,Residential,Gauteng,Active,1383636.98,42900.0,0.0,2026-11-28,1426000.0,N
+LN-0207,Themba Smith,Residential,KwaZulu-Natal,Payment plan,444191.29,20300.0,23683.33,2026-10-26,404000.0,Y
+LN-0208,Ruan Khumalo,Residential,Gauteng,ACTIVE ,367745.27,14700.0,6860.0,2026-10-30,876000.0,N
+LN-0209,Lerato Naidoo,Residential,KwaZulu-Natal,ACTIVE ,1485859.56,41000.0,65600.0,2026-10-08,1651000.0,N
+LN-0210,Karin Botha,Residential,Eastern Cape,active,218892.19,7500.0,0.0,2026-11-05,534000.0,N
+LN-0211,Ruan Pretorius,Residential,KwaZulu-Natal,Actv,351234.38,7800.0,0.0,2026-11-18,355000.0,N
+LN-0212,Ruan Naidoo,Arrear levy loan,Eastern Cape,With attorneys,1210884.69,30600.0,163200.0,2026-06-01,2374000.0,N
+LN-0213,Michael Smith,Residential,Gauteng,active,674047.02,30700.0,0.0,2026-11-18,1183000.0,N
+LN-0214,Bongani Pillay,Commercial,Gauteng,Actv,2167381.52,38900.0,23340.0,2026-10-21,4168000.0,N
+LN-0215,Johan Pretorius,Commercial,Eastern Cape,Actv,345714.7,14200.0,0.0,2026-11-17,353000.0,N
+LN-0216,Johan van der Merwe,Commercial,Western Cape,Pmt Plan,3764903.84,96500.0,238033.33,2026-08-23,4827000.0,Y
+LN-0217,Sipho van der Merwe,Commercial,KwaZulu-Natal,active,2279882.66,54600.0,38220.0,2026-10-15,3304000.0,N
+LN-0218,Pieter Smith,Commercial,Gauteng,Actv,1472804.06,44100.0,27930.0,2026-10-28,1518000.0,N
+LN-0219,Themba Botha,Residential,Eastern Cape,With attorneys,719884.2,23000.0,115000.0,2026-06-22,1200000.0,N
+LN-0220,Ruan Jacobs,Residential,Gauteng,active,332855.81,14000.0,5133.33,2026-10-28,756000.0,N
+LN-0092,Ayesha Ndlovu,Residential,Western Cape,Actv,428501.14,27300.0,0.0,2026-11-16,659000.0,N
+LN-0035,David Smith,Arrear levy loan,Eastern Cape,Active,331270.13,10000.0,0.0,2026-11-05,425000.0,N
+LN-0106,Johan Dlamini,Arrear levy loan,Western Cape,active,307563.77,10200.0,0.0,2026-11-07,504000.0,N
+LN-0181,Michael Pretorius,Residential,Eastern Cape,Actv,384644.68,11000.0,0.0,2026-11-17,592000.0,N
+LN-0089,Michael Dlamini,Residential,KwaZulu-Natal,Active,1096188.14,43800.0,122640.0,2026-08-21,1713000.0,N

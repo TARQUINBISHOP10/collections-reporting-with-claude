@@ -1,0 +1,175 @@
+{
+  "report_date": "2026-11-30",
+  "note": "All figures are synthetic sample data.",
+  "loans": 220,
+  "book_balance_zar": 197249920.63,
+  "total_arrears_zar": 11260363.32,
+  "loans_in_arrears": 112,
+  "share_90_plus": 0.1319,
+  "loans_needing_action": 82,
+  "flag_counts": {
+    "90+ days in arrears": 29,
+    "Payment plan broken": 10,
+    "Balance exceeds security value (LTV > 100%)": 40,
+    "No payment in 60+ days but still marked Active": 12,
+    "Missing last-payment date": 6
+  },
+  "by_bucket": [
+    {
+      "arrears_bucket": "Current",
+      "loans": 108,
+      "balance_zar": 92335884.33,
+      "arrears_zar": 0.0,
+      "share_of_book": 0.4681
+    },
+    {
+      "arrears_bucket": "1-30 days",
+      "loans": 43,
+      "balance_zar": 38407334.57,
+      "arrears_zar": 697123.34,
+      "share_of_book": 0.1947
+    },
+    {
+      "arrears_bucket": "31-60 days",
+      "loans": 24,
+      "balance_zar": 21877628.22,
+      "arrears_zar": 1067133.31,
+      "share_of_book": 0.1109
+    },
+    {
+      "arrears_bucket": "61-90 days",
+      "loans": 16,
+      "balance_zar": 18615604.59,
+      "arrears_zar": 1300393.33,
+      "share_of_book": 0.0944
+    },
+    {
+      "arrears_bucket": "90+ days",
+      "loans": 29,
+      "balance_zar": 26013468.92,
+      "arrears_zar": 8195713.34,
+      "share_of_book": 0.1319
+    }
+  ],
+  "by_segment": [
+    {
+      "segment": "Arrear levy loan",
+      "loans": 59,
+      "balance_zar": 39658267.43,
+      "arrears_zar": 2919119.99,
+      "arrears_ratio": 0.0736
+    },
+    {
+      "segment": "Commercial",
+      "loans": 47,
+      "balance_zar": 80789685.88,
+      "arrears_zar": 4547663.34,
+      "arrears_ratio": 0.0563
+    },
+    {
+      "segment": "Residential",
+      "loans": 114,
+      "balance_zar": 76801967.32000001,
+      "arrears_zar": 3793579.9899999998,
+      "arrears_ratio": 0.0494
+    }
+  ],
+  "top_10_actions": [
+    {
+      "loan_id": "LN-0004",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 3644916.35,
+      "days_past_due": 48,
+      "ltv": 1.01,
+      "action_reasons": "Payment plan broken; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Call borrower within 48h; reinstate or terminate plan"
+    },
+    {
+      "loan_id": "LN-0117",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 2282955.25,
+      "days_past_due": 321,
+      "ltv": 1.14,
+      "action_reasons": "90+ days in arrears; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Escalate to legal; review security valuation"
+    },
+    {
+      "loan_id": "LN-0103",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 1919742.43,
+      "days_past_due": 475,
+      "ltv": 1.12,
+      "action_reasons": "90+ days in arrears; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Escalate to legal; review security valuation"
+    },
+    {
+      "loan_id": "LN-0013",
+      "segment": "Residential",
+      "outstanding_balance_zar": 1192357.34,
+      "days_past_due": 91,
+      "ltv": 1.05,
+      "action_reasons": "90+ days in arrears; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Escalate to legal; review security valuation"
+    },
+    {
+      "loan_id": "LN-0026",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 1137981.69,
+      "days_past_due": 144,
+      "ltv": 1.06,
+      "action_reasons": "90+ days in arrears; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Escalate to legal; review security valuation"
+    },
+    {
+      "loan_id": "LN-0182",
+      "segment": "Residential",
+      "outstanding_balance_zar": 1033177.16,
+      "days_past_due": 159,
+      "ltv": 1.14,
+      "action_reasons": "90+ days in arrears; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Escalate to legal; review security valuation"
+    },
+    {
+      "loan_id": "LN-0139",
+      "segment": "Residential",
+      "outstanding_balance_zar": 731412.63,
+      "days_past_due": 405,
+      "ltv": 1.11,
+      "action_reasons": "90+ days in arrears; Balance exceeds security value (LTV > 100%)",
+      "next_step": "Escalate to legal; review security valuation"
+    },
+    {
+      "loan_id": "LN-0066",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 3805187.95,
+      "days_past_due": 51,
+      "ltv": 0.79,
+      "action_reasons": "Payment plan broken",
+      "next_step": "Call borrower within 48h; reinstate or terminate plan"
+    },
+    {
+      "loan_id": "LN-0015",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 2322978.58,
+      "days_past_due": 367,
+      "ltv": 0.6,
+      "action_reasons": "90+ days in arrears",
+      "next_step": "Escalate to legal"
+    },
+    {
+      "loan_id": "LN-0216",
+      "segment": "Commercial",
+      "outstanding_balance_zar": 3764903.84,
+      "days_past_due": 74,
+      "ltv": 0.78,
+      "action_reasons": "Payment plan broken",
+      "next_step": "Call borrower within 48h; reinstate or terminate plan"
+    }
+  ],
+  "data_quality_log": [
+    "Removed 5 duplicate rows (double export).",
+    "Standardised 162 status labels to Active / Payment plan / Legal.",
+    "Converted 10 balances stored as text (e.g. 'R 1,234.00') to numbers.",
+    "6 loans have no last-payment date - flagged for the team to fix at source."
+  ]
+}
